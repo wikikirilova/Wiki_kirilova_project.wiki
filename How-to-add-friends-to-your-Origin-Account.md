@@ -27,4 +27,9 @@ Here you will learn how to add friends to your Origin Account.
 
 8. Press View Profile button
 
+![Archardor View Profile](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Archardor%20View%20profile.png)
+
+9. You are redirected to your Friend Profile
+
+
 
