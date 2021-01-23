@@ -29,7 +29,11 @@ In this WishList are all the games that you wish to buy some day.
 
 ![Percentage Discount](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/what%20%25%20the%20game%20have%20to%20reach%20%20so%20you%20can%20buy%20it.png)
 
-11. Press Add to WishList
+11. Press Add to WishList Button
+
+![Add to WishList Button](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Press%20add%20to%20WishList%20button%20.png)
+
+12. The Game is Added to your WishList
 
 
 
