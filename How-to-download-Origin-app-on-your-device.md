@@ -15,4 +15,10 @@ Here you will learn how to download Origin app on your device.
 ![Origin Website](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Origin%20Website.png)
 
 2. Press the 'Download' option in the left panel under the 'Notifications' Label
+3. You are redirected to the Download Page, Where you can choose The OS For which you want to install the app
+
+![Download For Windows](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Download%20for%20windows.png)
+
+4. Press the Download Button
+5. Downloading automatically starts
 
