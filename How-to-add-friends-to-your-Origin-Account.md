@@ -8,7 +8,7 @@ Here you will learn how to add friends to your Origin Account.
 # Steps
 1. Log in to your Origin Account.
 2. You are redirected to the Home page.
-3. Press 'Friends' Labe on the top of the app 
+3. Press 'Friends' Label on the top of the app 
 
 ![Friends Label](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Frient%20label.png)
 
