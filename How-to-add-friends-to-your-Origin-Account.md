@@ -12,4 +12,7 @@ Here you will learn how to add friends to your Origin Account.
 
 ![Friends Label](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Frient%20label.png)
 
-4.
+4.Press 'Friends' Label 
+
+![Press Friends Label](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Press%20friend%20label.png)
+
