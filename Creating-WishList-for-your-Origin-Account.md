@@ -22,5 +22,14 @@ In this WishList are all the games that you wish to buy some day.
 
 8. Press 'Get The Game' Button Dropdown option 
 
+![DropDown option](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Press%20add%20to%20WishList.png)
+
+9. Press Add to WishList 
+10. You are redirected to Page where you can select on what percentage discount you will  want to buy the game 
+
+
+
+
+
 
 
