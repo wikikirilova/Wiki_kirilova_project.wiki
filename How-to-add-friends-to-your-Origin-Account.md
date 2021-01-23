@@ -19,7 +19,7 @@ Here you will learn how to add friends to your Origin Account.
 5. Press 'Add a Friend'
 6. Write down your friend's Public ID, real name  or email and press Search.
 
-
+![Search for your friend](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Archardor.png)
 
 7. You are redirected to the result of the search 
 
