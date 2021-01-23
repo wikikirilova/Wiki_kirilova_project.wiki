@@ -4,3 +4,4 @@
 --|---|---|--|--
 The concept of Origin| Here you learn What is Origin| Viktoriya | Done| [The concept of Origin](https://github.com/wikikirilova/Wiki_kirilova_project/wiki/The-Concept-of-Origin)
 Creating WishList for your Origin Account| Here you learn How to Create WishList| Viktoriya | Done| [Creating WishList for your Origin Account](https://github.com/wikikirilova/Wiki_kirilova_project/wiki/Creating-WishList-for-your-Origin-Account)
+Buying games for your  Origin Account| Here you learn How to buy a game| Viktoriya| Done| 
