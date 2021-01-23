@@ -33,8 +33,5 @@ Here you will learn how to buy games for your Origin Account
 12. Write down your card Credentials
 13. Press Proceed to Review Order
 
-
-
-
-
 # Result
+You have the game in your library section
