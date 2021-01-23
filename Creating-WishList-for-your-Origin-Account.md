@@ -7,3 +7,8 @@ In this WishList are all the games that you wish to buy some day.
 2. You Must Have a Origin Account and be Logged in
 
 # Steps
+1. Open the app
+2. Go to the left panel menu and search for your game
+3. Type the name of the game you want
+4. Click Enter
+5. You are redirected to the 'Store Results' Page
