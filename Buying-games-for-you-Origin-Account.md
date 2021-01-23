@@ -17,6 +17,9 @@ Here you will learn how to buy games for your Origin Account
 
 6. Press on the game you have searched
 7. You are redirected to the 'Get The Game' Page
+
+![Get the game page](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Get%20the%20game%20page.png)
+
 8. Press 'Get The Game' Button
 9. You are redirected to the payment page where you have to select the price which you want to pay for the game 
 10. Select the price 
