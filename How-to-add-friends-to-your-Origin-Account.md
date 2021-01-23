@@ -31,5 +31,11 @@ Here you will learn how to add friends to your Origin Account.
 
 9. You are redirected to your Friend Profile
 
+![Archardor Profile](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Archardor%20profile.png)
 
+10. Press 'Send Friend Request' Button
+11. Wait for the friend request to be accepted.
+
+# Result
+After sending the request and after your friend's acceptance of your request you will have a friend to play with online.
 
