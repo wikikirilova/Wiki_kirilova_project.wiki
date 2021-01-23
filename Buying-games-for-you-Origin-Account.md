@@ -26,7 +26,9 @@ Here you will learn how to buy games for your Origin Account
 ![Choosing price](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Choosing%20price.png)
 
 10. Select the price 
-11. You are redirected to the payment page where you have to select rather you are going to use PayPal or a credit card or UnionPay e.t.c
+11. You are redirected to the payment method page where you have to select rather you are going to use PayPal or a credit card or UnionPay e.t.c
+
+![Payment Method](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Payment%20method.png)
 
 12. Write down your card Credentials
 13. Press Proceed to Review Order
