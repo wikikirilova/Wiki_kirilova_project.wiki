@@ -35,7 +35,8 @@ In this WishList are all the games that you wish to buy some day.
 
 12. The Game is Added to your WishList
 
-
+# Result
+By adding a game to your WishList you will get notified by Origin every time this game is on your slected Discount.
 
 
 
