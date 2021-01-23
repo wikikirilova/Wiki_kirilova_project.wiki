@@ -22,3 +22,6 @@ Here you will learn how to download Origin app on your device.
 4. Press the Download Button
 5. Downloading automatically starts
 
+# Result
+After installation you will have the Origin app
+
