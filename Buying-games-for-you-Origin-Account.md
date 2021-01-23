@@ -34,4 +34,4 @@ Here you will learn how to buy games for your Origin Account
 13. Press Proceed to Review Order
 
 # Result
-You have the game in your library section
+You have the game in 'My Game Library' section
