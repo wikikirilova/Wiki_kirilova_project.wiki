@@ -16,3 +16,5 @@ Here you will learn how to add friends to your Origin Account.
 
 ![Press Friends Label](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Press%20friend%20label.png)
 
+5. Press 'Add a Friend'
+6. Write down your friend's Public ID, real name  or email and press Search.
