@@ -15,4 +15,6 @@ In this WishList are all the games that you wish to buy some day.
 
 ![Store Result Page](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Store%20result%20page.png)
 
-6.
+6. Press on the game you have searched
+7. You are redirected to the 'Get The Game' Page
+
