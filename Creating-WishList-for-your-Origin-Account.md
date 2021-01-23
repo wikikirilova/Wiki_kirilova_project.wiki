@@ -12,3 +12,7 @@ In this WishList are all the games that you wish to buy some day.
 3. Type the name of the game you want
 4. Click Enter
 5. You are redirected to the 'Store Results' Page
+
+![Store Result Page](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Store%20result%20page.png)
+
+6.
