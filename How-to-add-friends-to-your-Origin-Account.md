@@ -23,6 +23,8 @@ Here you will learn how to add friends to your Origin Account.
 
 7. You are redirected to the result of the search 
 
+![Results of the Search](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Results%20of%20the%20search.png)
+
+8. Press View Profile button
 
 
-8.
