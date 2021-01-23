@@ -10,4 +10,4 @@ Here you will learn how to download games from Origin
 ![Downloading games](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Graf%20for%20downloading%20games.png)
 
 # Result
-The game is Downloaded and Ready to be played 
+The game is Installed and Ready to be played 
