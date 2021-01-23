@@ -18,3 +18,7 @@ In this WishList are all the games that you wish to buy some day.
 6. Press on the game you have searched
 7. You are redirected to the 'Get The Game' Page
 
+![Get the game page](https://github.com/wikikirilova/Wiki_kirilova_project/blob/main/Get%20the%20game%20page.png)
+
+8.
+
