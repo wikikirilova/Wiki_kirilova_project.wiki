@@ -23,3 +23,6 @@ Here you will learn how to add friends to your Origin Account.
 
 7. You are redirected to the result of the search 
 
+
+
+8.
